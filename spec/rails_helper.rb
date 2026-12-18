@@ -81,3 +81,8 @@ Shoulda::Matchers.configure do |config|
     with.library :rails
   end
 end
+
+# FIX: for Capybara issue #2865:
+Dir[Rails.root.join("spec/support/**/*.rb")].sort.each do |f|
+  require f
+end
