@@ -1,4 +1,8 @@
 class UserSearch < ApplicationSearch
+  def filter_options
+    Hash.new
+  end
+
   def query
     scope = @scope
 
